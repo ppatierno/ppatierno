@@ -2,6 +2,7 @@
 
 | Date          | Title |
 |:--------------|:------|
+| November 9, 2026 | [From a PEM file to a Java keystore: what's inside, and what Java 28 adds](https://paolopatierno.dev/posts/2026-11-09-pem-pkcs8-java-keystore/) |
 | November 3, 2026 | [Cruise Control joins the Linux Foundation: what it means for Strimzi](https://strimzi.io/blog/2026/11/03/cruise-control-joins-linux-foundation/) |
 | October 19, 2026 | [Post-Quantum TLS made easy in Java: Hybrid Key Exchange in action](https://paolopatierno.dev/posts/2026-10-19-post-quantum-tls-java/) |
 | July 27, 2026 | [Your model is already outdated: online Machine Learning training with Apache Kafka and DJL](https://paolopatierno.dev/posts/2026-07-27-ml-kafka-djl/) |
