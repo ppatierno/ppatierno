@@ -23,4 +23,7 @@
 | May 14, 2020 | [Mirroring from Apache Kafka to Azure Event Hub](https://strimzi.io/blog/2020/05/14/mirror-kafka-eventhub/) |
 | November 5, 2019 | [Exposing your Apache Kafka cluster through the HTTP bridge](https://strimzi.io/blog/2019/11/05/exposing-http-bridge/) |
 | July 19, 2019 | [Bridging the HTTP protocol to Apache Kafka](https://strimzi.io/blog/2019/07/19/http-bridge-intro/) |
-| January 10, 2018 | [Eclipse Hono – Connecting large numbers of IoT devices](https://blog.bosch-si.com/developer/eclipse-hono-connecting-large-numbers-of-iot-devices/)
+| January 10, 2018 | [Eclipse Hono – Connecting large numbers of IoT devices](https://blog.bosch-si.com/developer/eclipse-hono-connecting-large-numbers-of-iot-devices/) |
+| May 28, 2017 | [Strengths and Weaknesses of IoT Communication Patterns](https://dzone.com/articles/strengths-and-weaknesses-of-iot-communication-patterns) |
+| July 30, 2017 | [Don't Use Apache Kafka Consumer Groups the Wrong Way!](https://dzone.com/articles/dont-use-apache-kafka-consumer-groups-the-wrong-wa)
+| January 18, 2016 | [AMQP Essentials - The Binary Transfer Protocol for Enterprise Applications and IoT](https://dzone.com/refcardz/amqp-essentials) |
