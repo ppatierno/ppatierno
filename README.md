@@ -16,7 +16,7 @@ metadata:
         cncf/maintainer: Strimzi
         cncf/ambassador: true
         eclipse/committer: Vert.x, Hono & Paho
-        apache/tsc: Cruise Control
+        linuxfoundation/tsc: Cruise Control
     annotations:
         family: dad of two, husband of one
         sports: running, swimming, motogp, vr46, ducati, formula1, ferrari, ssc napoli
