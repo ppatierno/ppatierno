@@ -16,11 +16,13 @@ metadata:
         cncf/maintainer: Strimzi
         cncf/ambassador: true
         eclipse/committer: Vert.x, Hono & Paho
+        apache/tsc: Cruise Control
     annotations:
         family: dad of two, husband of one
         sports: running, swimming, motogp, vr46, ducati, formula1, ferrari, ssc napoli
         community: cncf napoli, devday
 spec:
+    website: http://paolopatierno.dev
     replicas: 1
     containers:
     - image: patiernohub.io/paolo:latest   
