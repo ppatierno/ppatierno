@@ -19,8 +19,7 @@ metadata:
         linuxfoundation/tsc: Cruise Control
     annotations:
         family: dad of two, husband of one
-        sports: running, swimming, motogp, vr46, ducati, formula1, ferrari, ssc napoli
-        community: cncf napoli, devday
+        sports: running, swimming, motogp, vr46, formula1, ferrari, ssc napoli, napoli basket
 spec:
     website: http://paolopatierno.dev
     replicas: 1
