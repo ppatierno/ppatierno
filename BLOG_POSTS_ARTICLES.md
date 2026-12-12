@@ -10,7 +10,7 @@
 | July 9, 2026 | [Gateway API and TLSRoute support in Strimzi](https://strimzi.io/blog/2026/07/09/gateway-api-tlsroute-support-in-strimzi/) |
 | January 5, 2026 | [Dimensions of understanding in AI/ML roles](https://paolopatierno.dev/posts/2026-01-05-dimensions-of-understanding-in-ai-ml-roles/) |
 | December 10, 2025 | [AI/ML Streaming patterns with Apache Kafka](https://paolopatierno.dev/posts/2025-12-10-ai-ml-streaming-patterns-apache-kafka/) |
-| November 30, 2024 | [Auto-rebalancing on cluster scaling](https://strimzi.io/blog/2024/11/25/autorebalancing-on-scaling/) |
+| November 25, 2024 | [Auto-rebalancing on cluster scaling](https://strimzi.io/blog/2024/11/25/autorebalancing-on-scaling/) |
 | March 22, 2024 | [Migrate your Strimzi-operated cluster from ZooKeeper to KRaft](https://strimzi.io/blog/2024/03/22/strimzi-kraft-migration/) |
 | March 21, 2024 | [From ZooKeeper to KRaft: How the Kafka migration works](https://strimzi.io/blog/2024/03/21/kraft-migration/) |
 | March 1, 2023 | [Tracing in Apache Kafka: from OpenTracing to OpenTelemetry](https://strimzi.io/blog/2023/03/01/opentelemetry/) | 
@@ -25,6 +25,6 @@
 | November 5, 2019 | [Exposing your Apache Kafka cluster through the HTTP bridge](https://strimzi.io/blog/2019/11/05/exposing-http-bridge/) |
 | July 19, 2019 | [Bridging the HTTP protocol to Apache Kafka](https://strimzi.io/blog/2019/07/19/http-bridge-intro/) |
 | January 10, 2018 | [Eclipse Hono – Connecting large numbers of IoT devices](https://blog.bosch-si.com/developer/eclipse-hono-connecting-large-numbers-of-iot-devices/) |
+| July 30, 2017 | [Don't Use Apache Kafka Consumer Groups the Wrong Way!](https://dzone.com/articles/dont-use-apache-kafka-consumer-groups-the-wrong-wa) |
 | May 28, 2017 | [Strengths and Weaknesses of IoT Communication Patterns](https://dzone.com/articles/strengths-and-weaknesses-of-iot-communication-patterns) |
-| July 30, 2017 | [Don't Use Apache Kafka Consumer Groups the Wrong Way!](https://dzone.com/articles/dont-use-apache-kafka-consumer-groups-the-wrong-wa)
 | January 18, 2016 | [AMQP Essentials - The Binary Transfer Protocol for Enterprise Applications and IoT](https://dzone.com/refcardz/amqp-essentials) |

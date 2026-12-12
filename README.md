@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white&link=https://www.linkedin.com/in/paolopatierno/)](https://www.linkedin.com/in/paolopatierno/)
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat&logo=YouTube&logoColor=white&link=https://www.youtube.com/channel/UCxVqQCMvXlQKuO4G6vSTRDQ)](https://www.youtube.com/@ppatierno)
 [![Credly Badges](https://img.shields.io/badge/Credly-Badges-FF6B35?logo=credly&logoColor=white)](https://www.credly.com/users/paolo-patierno)
-[![Stacko Overflow](https://img.shields.io/static/v1?style=flat-square&logo=stackoverflow&label=&message=StackOverflow&color=5b5b5b&labelColor=5b5b5b)](https://stackoverflow.com/users/2210944/ppatierno)
+[![Stack Overflow](https://img.shields.io/static/v1?style=flat-square&logo=stackoverflow&label=&message=StackOverflow&color=5b5b5b&labelColor=5b5b5b)](https://stackoverflow.com/users/2210944/ppatierno)
 [![Sessionize](https://img.shields.io/badge/-Sessionize-1AB394?style=flat&logo=sessionize&logoColor=white&link=https://sessionize.com/paolo-patierno/)](https://sessionize.com/paolo-patierno/)
 
 ```yaml
@@ -60,5 +60,5 @@ Following some playlists from my YouTube channel:
 
 ### All presentation slides
 
-You can find alla my presentation slides [here](https://github.com/ppatierno/presentations).
+You can find all my presentation slides [here](https://github.com/ppatierno/presentations).
 
