@@ -21,21 +21,21 @@ metadata:
         family: dad of two, husband of one
         sports: running, swimming, motogp, vr46, formula1, ferrari, ssc napoli, napoli basket
 spec:
-    website: http://paolopatierno.dev
+    website: https://paolopatierno.dev
     replicas: 1
     containers:
-    - image: patiernohub.io/paolo:latest   
+    - image: patiernohub.io/paolo:latest
 ```
 
 ### Latest blog posts and articles
 
 | Date          | Title |
 |:--------------|:------|
-| November 30, 2026 | [Is my TLS connection really post-quantum? Asking the JDK 28 API](https://paolopatierno.dev/posts/2026-11-30-post-quantum-tls-observability-java/) |
-| November 9, 2026 | [From a PEM file to a Java keystore: what's inside, and what Java 28 adds](https://paolopatierno.dev/posts/2026-11-09-pem-pkcs8-java-keystore/) |
-| November 3, 2026 | [Cruise Control joins the Linux Foundation: what it means for Strimzi](https://strimzi.io/blog/2026/11/03/cruise-control-joins-linux-foundation/) |
-| October 19, 2026 | [Post-Quantum TLS made easy in Java: Hybrid Key Exchange in action](https://paolopatierno.dev/posts/2026-10-19-post-quantum-tls-java/) |
-| July 27, 2026 | [Your model is already outdated: online Machine Learning training with Apache Kafka and DJL](https://paolopatierno.dev/posts/2026-07-27-ml-kafka-djl/) |
+| Nov 30, 2026 | [Is my TLS connection really post-quantum? Asking the JDK 28 API](https://paolopatierno.dev/posts/2026-11-30-post-quantum-tls-observability-java/) |
+| Nov 9, 2026 | [From a PEM file to a Java keystore: what's inside, and what Java 28 adds](https://paolopatierno.dev/posts/2026-11-09-pem-pkcs8-java-keystore/) |
+| Nov 3, 2026 | [Cruise Control joins the Linux Foundation: what it means for Strimzi](https://strimzi.io/blog/2026/11/03/cruise-control-joins-linux-foundation/) |
+| Oct 19, 2026 | [Post-Quantum TLS made easy in Java: Hybrid Key Exchange in action](https://paolopatierno.dev/posts/2026-10-19-post-quantum-tls-java/) |
+| Jul 27, 2026 | [Your model is already outdated: online Machine Learning training with Apache Kafka and DJL](https://paolopatierno.dev/posts/2026-07-27-ml-kafka-djl/) |
 
 [**All blog posts and articles**](./BLOG_POSTS_ARTICLES.md)
 
@@ -43,11 +43,11 @@ spec:
 
 | Date          | Title |
 |:--------------|:------|
-| Oct 24, 2026 | The Quantum Heist: Your Data Is Already Gone - [slide](https://github.com/ppatierno/presentations/blob/main/2026/2026-10-24%20The%20Quantum%20Heist%20Your%20Data%20Is%20Already%20Gone.pdf) [video (italian)](https://youtu.be/lm8Y6pX7PeU?t=1758) |
-| Jun 03, 2026 | StrimziCon 2026 Keynote - [slide](https://github.com/ppatierno/presentations/blob/main/2026/2026-06-03%20StrimziCon%202026%20Keynote.pdf) [video](https://www.youtube.com/watch?v=8U7jBzDJd8c) [video](https://www.youtube.com/watch?v=Mh-Ac4grti0) |
-| May 20, 2026 | Streaming AI/ML with Apache Kafka: real-time patterns for modern intelligence - [slide](https://github.com/ppatierno/presentations/blob/main/2026/2026-05-20%20Streaming%20AI_ML%20with%20Apache%20Kafka%20Real-Time%20Patterns%20for%20Modern%20Intelligence.pdf) [video](https://current.confluent.io/post-conference-videos-26/streaming-aiml-with-apache-kafka-realtime-patterns-for-modern-intelligence-ldn26) |
-| Mar 25, 2026 | The road to Strimzi 1.0 - [slide](https://github.com/ppatierno/presentations/blob/main/2026/2026-03-25%20The%20Road%20to%20Strimzi%201.0.pdf) [video](https://www.youtube.com/watch?v=1BtVSQ0t-CU) |
-| Nov 11, 2025 | Beyond the operators: the full Strimzi ecosystem for Kafka on Kubernetes - [slide](https://github.com/ppatierno/presentations/blob/main/2025/2025-11-11%20Beyond%20the%20operators%20the%20full%20Strimzi%20ecosystem%20for%20Kafka%20on%20Kubernetes.pdf) [video](https://www.youtube.com/watch?v=mYt9C0YQxDY) |
+| Oct 24, 2026 | The Quantum Heist: Your Data Is Already Gone - [slides](https://github.com/ppatierno/presentations/blob/main/2026/2026-10-24%20The%20Quantum%20Heist%20Your%20Data%20Is%20Already%20Gone.pdf) [video (italian)](https://youtu.be/lm8Y6pX7PeU?t=1758) |
+| Jun 3, 2026 | StrimziCon 2026 Keynote - [slides](https://github.com/ppatierno/presentations/blob/main/2026/2026-06-03%20StrimziCon%202026%20Keynote.pdf) [video](https://www.youtube.com/watch?v=8U7jBzDJd8c) [video](https://www.youtube.com/watch?v=Mh-Ac4grti0) |
+| May 20, 2026 | Streaming AI/ML with Apache Kafka: real-time patterns for modern intelligence - [slides](https://github.com/ppatierno/presentations/blob/main/2026/2026-05-20%20Streaming%20AI_ML%20with%20Apache%20Kafka%20Real-Time%20Patterns%20for%20Modern%20Intelligence.pdf) [video](https://current.confluent.io/post-conference-videos-26/streaming-aiml-with-apache-kafka-realtime-patterns-for-modern-intelligence-ldn26) |
+| Mar 25, 2026 | The road to Strimzi 1.0 - [slides](https://github.com/ppatierno/presentations/blob/main/2026/2026-03-25%20The%20Road%20to%20Strimzi%201.0.pdf) [video](https://www.youtube.com/watch?v=1BtVSQ0t-CU) |
+| Nov 11, 2025 | Beyond the operators: the full Strimzi ecosystem for Kafka on Kubernetes - [slides](https://github.com/ppatierno/presentations/blob/main/2025/2025-11-11%20Beyond%20the%20operators%20the%20full%20Strimzi%20ecosystem%20for%20Kafka%20on%20Kubernetes.pdf) [video](https://www.youtube.com/watch?v=mYt9C0YQxDY) |
 
 [**All talks and videos**](./TALKS_VIDEOS.md)
 
