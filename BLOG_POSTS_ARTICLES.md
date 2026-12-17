@@ -2,6 +2,7 @@
 
 | Date          | Title |
 |:--------------|:------|
+| Dec 17, 2026 | [Getting ready for the quantum era: Post-Quantum Hybrid Key Exchange in Strimzi](https://strimzi.io/blog/2026/12/17/post-quantum-hybrid-key-exchange-in-strimzi/) |
 | Nov 30, 2026 | [Is my TLS connection really post-quantum? Asking the JDK 28 API](https://paolopatierno.dev/posts/2026-11-30-post-quantum-tls-observability-java/) |
 | Nov 9, 2026 | [From a PEM file to a Java keystore: what's inside, and what Java 28 adds](https://paolopatierno.dev/posts/2026-11-09-pem-pkcs8-java-keystore/) |
 | Nov 3, 2026 | [Cruise Control joins the Linux Foundation: what it means for Strimzi](https://strimzi.io/blog/2026/11/03/cruise-control-joins-linux-foundation/) |
