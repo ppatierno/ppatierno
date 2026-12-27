@@ -2,8 +2,8 @@
 [![X](https://img.shields.io/badge/X-@ppatierno-000000?style=flat&logo=x&logoColor=white)](https://x.com/ppatierno)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/paolopatierno/)
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=flat&logo=YouTube&logoColor=white)](https://www.youtube.com/@ppatierno)
-[![Credly Badges](https://img.shields.io/badge/Credly-Badges-FF6B35?logo=credly&logoColor=white)](https://www.credly.com/users/paolo-patierno)
-[![Stack Overflow](https://img.shields.io/static/v1?style=flat-square&logo=stackoverflow&label=&message=StackOverflow&color=5b5b5b&labelColor=5b5b5b)](https://stackoverflow.com/users/2210944/ppatierno)
+[![Credly Badges](https://img.shields.io/badge/Credly-Badges-FF6B35?style=flat&logo=credly&logoColor=white)](https://www.credly.com/users/paolo-patierno)
+[![Stack Overflow](https://img.shields.io/badge/-StackOverflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/2210944/ppatierno)
 [![Sessionize](https://img.shields.io/badge/-Sessionize-1AB394?style=flat&logo=sessionize&logoColor=white)](https://sessionize.com/paolo-patierno/)
 
 ```yaml
