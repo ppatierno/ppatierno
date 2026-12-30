@@ -51,14 +51,9 @@ spec:
 
 [**All talks and videos**](./TALKS_VIDEOS.md)
 
-### YouTube playlists
+### Resources
 
-Following some playlists from my YouTube channel:
-
-* [Conference talks](https://www.youtube.com/playlist?list=PLCO8cNaJZ5Jrmqb9Kd8HVBu57lvtzFO7x): contains recordings of most of my speaking sessions.
-* [Demos](https://www.youtube.com/playlist?list=PLCO8cNaJZ5JogHkJ8Vu00Qo8oEQBXIzx2): contains recordings of some demos on projects I worked on.
-
-### All presentation slides
-
-You can find all my presentation slides [here](https://github.com/ppatierno/presentations).
+* [Presentation slides](https://github.com/ppatierno/presentations): all my slides, in one repository.
+* [Conference talks playlist](https://www.youtube.com/playlist?list=PLCO8cNaJZ5Jrmqb9Kd8HVBu57lvtzFO7x): recordings of most of my speaking sessions.
+* [Demos playlist](https://www.youtube.com/playlist?list=PLCO8cNaJZ5JogHkJ8Vu00Qo8oEQBXIzx2): demos of projects I work on.
 
