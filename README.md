@@ -18,8 +18,8 @@ metadata:
         eclipse/committer: Vert.x, Hono & Paho
         linuxfoundation/tsc: Cruise Control
     annotations:
-        family: dad of two, husband of one
-        sports: running, swimming, motogp, vr46, formula1, ferrari, ssc napoli, napoli basket
+        family: [dad of two, husband of one]
+        sports: [running, swimming, motogp, vr46, formula1, ferrari, ssc napoli, napoli basket]
 spec:
     website: https://paolopatierno.dev
     replicas: 1
